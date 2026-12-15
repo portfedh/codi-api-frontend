@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import SyntaxHighlighter from 'react-syntax-highlighter';
-// @ts-expect-error - Style file doesn't have type definitions
-import tomorrowNight from 'react-syntax-highlighter/dist/styles/tomorrow-night';
+import { tomorrowNight } from 'react-syntax-highlighter/dist/esm/styles/hljs';
 import { useApiKey } from '../../hooks/useApiKey';
 import { copyToClipboard } from '../../utils/clipboard';
 import { curlTemplates, javascriptTemplates, pythonTemplates } from '../../utils/codeTemplates';
